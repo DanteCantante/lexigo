@@ -1,0 +1,475 @@
+word,translation,part_of_speech,tags,example,date_added
+أهلا,hello / hi,interjection,greetings,,2026-12-13
+أهلا وسهلا,hello / welcome,phrase,greetings,أهلا وسهلا  أهلاً فيك — Hi! Hello (responding to male),2026-12-13
+أهلاً فيك,hello to you (reply),phrase,greetings,أهلا وسهلا  أهلاً فيك — Hi! Hello (responding to male),2026-12-13
+مرحبا,hi,interjection,greetings,مرحبا حاجي يوسف — Hello sir (older man) Youssef.,2026-12-13
+كيف الحال,how are you? (to anyone),phrase,greetings,,2026-12-13
+كيفَ حالَك,how are you? (to a man),phrase,greetings,,2026-12-13
+كيفَ حالِك,how are you? (to a woman),phrase,greetings,,2026-12-13
+كيفَ حالكُم,how are you? (to a group),phrase,greetings,,2026-12-13
+كيفَك,how are you? (masc),phrase,greetings,كِيفَك يَا حَجّ؟ — How are you sir (older man)?,2026-12-13
+كيفِك,how are you? (fem),phrase,greetings,,2026-12-13
+تَمام,great / fine,adjective,greetings,,2026-12-13
+ماشي,ok,interjection,greetings,,2026-12-13
+تشَرَفنا,nice to meet you,phrase,greetings,,2026-12-13
+السَّلامُ عَلَيكُم,peace be upon you (Islamic greeting),phrase,greetings,السَّلامُ عَلَيكُم  وعليكم السلام — Greetings (Islamic). Response.,2026-12-13
+وعليكم السلام,and upon you peace (reply),phrase,greetings,السَّلامُ عَلَيكُم  وعليكم السلام — Greetings (Islamic). Response.,2026-12-13
+شو في ما في,what's up?,phrase,greetings,"أم جوش، شو في ما فيه؟ — Mother of Josh, what's up?!",2026-12-13
+مَعَ السَّلامة,goodbye,phrase,greetings,,2026-12-13
+اللّه يسَلّمَك,reply to goodbye (to a male),phrase,greetings,,2026-12-13
+اللّه يسَلّمِك,reply to goodbye (to a female),phrase,greetings,,2026-12-13
+يللا باي,bye / let me say bye,phrase,greetings,,2026-12-13
+بنشوفَِك,see you (m/f),phrase,greetings,,2026-12-13
+بالإذن,with permission (said when leaving),phrase,courtesy,,2026-12-13
+بعد إذنَِك,with your permission (m/f),phrase,courtesy,,2026-12-13
+بأمان الله,with God's protection (reply when someone leaves),phrase,courtesy,,2026-12-13
+ألله معَك,God be with you (masc),phrase,courtesy,,2026-12-13
+إسمح لي,excuse me / give me permission (to a male),phrase,courtesy,,2026-12-13
+إسمحي لي,excuse me / give me permission (to a female),phrase,courtesy,,2026-12-13
+لو سمحت,excuse me / pardon me,phrase,courtesy,"لو سمحت، عندي سؤال — Excuse me, I have a question.",2026-12-13
+عَن إِذْنِكَ,may I be excused? (to a male),phrase,courtesy,,2026-12-13
+عَن إِذْنِكِ,may I be excused? (to a female),phrase,courtesy,,2026-12-13
+تفَضَّل,please come in / go ahead / here you go (to a male),phrase,courtesy,"تْفَضَّل يَا حَجّ — Go ahead, sir (older man).",2026-12-13
+تفَضَّلي,please come in / go ahead / here you go (to a female),phrase,courtesy,"تْفَضَّلِي يَا صَبِيِّة — Here you go, miss.",2026-12-13
+تفَضَّلوا,please come in / go ahead / here you go (plural),phrase,courtesy,"تْفَضَّلُوا يَا صَبَايَا — Here you go, ladies.",2026-12-13
+شكراً,thank you,interjection,courtesy,"شُكْرًا يَا أَخِي — Thanks, brother.",2026-12-13
+أهلا وسهلا فيك,you're welcome (to a male),phrase,courtesy,,2026-12-13
+أهلا وسهلا فيكي,you're welcome (to a female),phrase,courtesy,,2026-12-13
+مِتْأَسِّف,I'm sorry (said by a male),adjective,courtesy,,2026-12-13
+مِتْأَسِّفَة,I'm sorry (said by a female),adjective,courtesy,,2026-12-13
+معليش,never mind / don't worry about it / sorry,phrase,courtesy,,2026-12-13
+اللّٰه يْخَلِّيك,thank you so much (lit. may God keep you),phrase,courtesy,"اللّٰه يْخَلِّيك يَا عَمُّو — Thank you so much, uncle.",2026-12-13
+سلامَتِك,get well soon,phrase,health;courtesy,,2026-12-13
+الله يسلَمِك,reply to get well soon,phrase,health;courtesy,,2026-12-13
+شو مالَك,what's wrong with you? (masc),phrase,feelings;questions,,2026-12-13
+شو مالِك,what's wrong with you? (fem),phrase,feelings;questions,,2026-12-13
+وَلا شي,nothing,phrase,phrases,,2026-12-13
+والله,really?! (lit. by God),interjection,phrases,,2026-12-13
+يَعْني,like... / I mean... (filler word),interjection,phrases,يَعْني، أَنا تَعْبان — I mean... I'm tired,2026-12-13
+يلّا,let's go / come on,interjection,phrases,يلّا يا شَباب — Let's go guys!,2026-12-13
+يا,O / hey (before addressing someone),particle,phrases,"شُكْرًا يَا أُخْتِي — Thank you, sister.",2026-12-13
+إيه,yes,interjection,phrases,"ايه، فَهِمت — Yes, I got it.",2026-12-13
+آه,yes,interjection,phrases,"آه، عِنْدنَا حَيَوَانَات أَلِيفَة — Yes, we have pets.",2026-12-13
+عَ حَق,right (correct),phrase,phrases,يِمْكِن هِيِّ عَ حَق — Maybe/perhaps she's right.,2026-12-13
+أنا,I,pronoun,pronouns,أنا مش تعبان — I am not tired.,2026-12-13
+إنتَ,you (masc; pronounced inte),pronoun,pronouns,إنتَ بِدَّك عِلم؟ — Do you (masc) want knowledge?,2026-12-13
+إنتِ,you (fem; pronounced inti),pronoun,pronouns,إنتِ جاهِزة؟ — Are you (fem) ready?,2026-12-13
+هو,he,pronoun,pronouns,هو مش مَريض — He's not sick.,2026-12-13
+هي,she,pronoun,pronouns,هي مش سَعيدة — She's not happy.,2026-12-13
+إِحْنا,we,pronoun,pronouns,"إِحْنا حَرّانين، وين المَي الباردة؟ — We're hot, where's the cold water?",2026-12-13
+إِنْتُو,you (plural),pronoun,pronouns,إِنْتُو مَجَانِين — You all (plural) are crazy.,2026-12-13
+هُمِّه,they,pronoun,pronouns,هُمِّه عَطْشَانِين — They are thirsty.,2026-12-13
+حَضِرتَك,you (masc; polite),pronoun,pronouns;courtesy,وين حَضِرتَك؟ — Where are you (male polite)?,2026-12-13
+حَضِرتِك,you (fem; polite),pronoun,pronouns;courtesy,وين حَضِرتِك؟ — Where are you (female polite)?,2026-12-13
+وين,where,question word,questions,وين الحَمّام؟ — Where is the bathroom?,2026-12-13
+شُو,what,question word,questions,شُو اِسْمَك؟ — What's your (masc) name?,2026-12-13
+كيف,how,question word,questions,كيف الجَوّ؟ — How is the weather?,2026-12-13
+ليش,why,question word,questions,ليش الحِصان أخضر — Why is the horse green?,2026-12-13
+إمتَى,when,question word,questions,إمتَى بِتروح — When do you (masc) go?,2026-12-13
+هَادا,this (masc),demonstrative,demonstratives,هَادا الكلب كْبير — This dog is big.,2026-12-13
+هاد,this (masc),demonstrative,demonstratives,هاد التَّمْرين صَعْب — This exercise is difficult,2026-12-13
+هَيدي,this (fem),demonstrative,demonstratives,هَيدي الزهرة حْلوة — This flower is pretty.,2026-12-13
+هاي,this (fem),demonstrative,demonstratives,هاي كِلْمة جْديدة — This is a new word.,2026-12-13
+هَادِي,this (fem),demonstrative,demonstratives,هَادِي مُنَظَّمِة بْرِيطَانِيِّة — This is a British organization.,2026-12-13
+هَداك,that (masc),demonstrative,demonstratives,هَداك الْجَوَاب غَلَط — That answer is wrong.,2026-12-13
+هَديك,that (fem),demonstrative,demonstratives,بَتْذَكَّر/بِتْذَكَّر هَديك الكِلْمة — I remember that word.,2026-12-13
+هون,here,adverb,places,الحَفْلة حِلْوة لأَنِّك هون — The party is fun because you're (fem) here.,2026-12-13
+هَيْك,like this / like that,adverb,phrases,بِيِعْمَل هَيْك كْتِير — He does that a lot.,2026-12-13
+مِن,from,preposition,prepositions,أنا مِن مدينة نيو هافِن — I'm from the city of New Haven.,2026-12-13
+بِ,in / at (attached prefix),preposition,prepositions,الباص بِالمدينة — The bus is in the city.,2026-12-13
+في,in,preposition,prepositions,أنا في جامعة ياله — I'm in Yale university.,2026-12-13
+عَ,to / on (short for على),preposition,prepositions,بَرُوح/بِروح ع الحفلة — I go to the party.,2026-12-13
+مع,with,preposition,prepositions,بدي سِكَّر مع قهوتي — I want sugar with my coffee.,2026-12-13
+تحت,under,preposition,prepositions,فيها شنطة تحت الكرسي — There is a bag under the chair.,2026-12-13
+جنب,next to,preposition,prepositions,أنا جنب شي وَرِخ — I'm next to something smelly/dirty.,2026-12-13
+فُوق,above,preposition,prepositions,أَنَا سَاكْنِة فُوق مَطْعَم — I (fem) live above a restaurant.,2026-12-13
+مش,not,particle,negation,أنا مش تعبان — I am not tired.,2026-12-13
+ما,not (negates verbs and عند),particle,negation,ما عندي دجاج — I don't have chicken.,2026-12-13
+مُو,not,particle,negation,بِيَاكُل أَكِل مُو صِحِّي — He eats unhealthy food.,2026-12-13
+عَم,progressive marker (-ing),particle,verbs,أَنَا عَم بْرُوح عَ غُرْفْتِي — I am going to my room.,2026-12-13
+رَاح,will (future marker),particle,verbs;time,رَاح أَرُوح/رُوح عَحَفْلِة يُوم السَّبْت — I'm going to a party on Saturday.,2026-12-13
+بَس,only / just,adverb,phrases,بِدّي شاي بَس — I only want tea.,2026-12-13
+كتير,a lot / very / many,adverb,phrases,عندي عصير كتير — I have a lot of juice.,2026-12-13
+شْوي,a little,adverb,phrases,أَنا جَوْعان شْوي — I'm a little hungry.,2026-12-13
+أَكْتَر,more,adverb,phrases,بِدِّي آكُل جَاج أَكْتَر — I want to eat more chicken.,2026-12-13
+بِسُرْعَة,fast / quickly,adverb,phrases,بِيقْدَر يِسْبَح بِسُرْعَة — He can swim fast.,2026-12-13
+بَكِّير,early,adverb,time,بْيِقْرُوا الصُّبُح بَكِّير — They read early in the morning.,2026-12-13
+يِمْكِن,maybe / perhaps,adverb,phrases,يِمْكِن هُوَّ بِالبَيت — Maybe/perhaps he's home.,2026-12-13
+لأَنُّو,because,conjunction,connectors,هُوَّ مَبْسوط لأَنُّو نَجَح — He's happy because he passed.,2026-12-13
+عَشان هيك,that's why,phrase,connectors,"الأَكْل لَذيذ، عَشان هيك بَحِبُّه/بْحِبُّه — The food is delicious, that's why I like it.",2026-12-13
+وَلّا,or,conjunction,connectors,بدَك عصير وَلّا مَي؟ — Do you (masc) want juice or water?,2026-12-13
+فيه,there is / there are (also في / فيها),particle,phrases,فيه راديو بِالمَطبَخ — There's a radio in the kitchen.,2026-12-13
+ما فيه,there isn't / there aren't,phrase,phrases;negation,ما فيه كرسي بالغُرفة — There's no chair in the room.,2026-12-13
+كل,every / all,adjective,phrases,بَرُوح/بِروح عالشِغِل كل يَوم — I go to work every day.,2026-12-13
+كل شي,everything,phrase,phrases,كل شي جاهِز — Everything is ready.,2026-12-13
+شي,something / thing,noun,phrases,بدّي شي حَلو — I want something sweet.,2026-12-13
+تاني,other / else,adjective,phrases,بِدّي شي تاني — I want something else.,2026-12-13
+لازِم,must / have to / need to,particle,verbs,لَازِم أَدْرُس/إِدْرُس اليَوم — I need/have to study today.,2026-12-13
+مُمْكِن,may / can / possible,particle,verbs;courtesy,مُمْكِن اِشْرَب هَاد؟ — May I drink that?,2026-12-13
+عَندي,I have,pseudo-verb,possession,عندي سُؤال — I have a question.,2026-12-13
+ما عندي,I don't have,pseudo-verb,possession;negation,ما عَندي شَنطة جْديدة — I don't have a new bag.,2026-12-13
+عِنْدَك,you (masc) have,pseudo-verb,possession,عِنْدَك تَلَتْطَعْشَر كْتَاب؟ — You have 13 books?,2026-12-13
+عنده,he has,pseudo-verb,possession,هو عنده بيت وَاسيع — He has a spacious house.,2026-12-13
+عِنْدْنَا,we have,pseudo-verb,possession,عِنْدْنَا انْتِخَابَات هَلَّأ — We have elections right now.,2026-12-13
+عِنْدْكُم,you (plural) have,pseudo-verb,possession,عِنْدْكُم كَلْب؟ — Do you (plural) have a dog?,2026-12-13
+عِنْدْهُم,they have,pseudo-verb,possession,عِنْدْهُم بِيت كْبِير — They have a big house.,2026-12-13
+مَعِي,I have (on me),pseudo-verb,possession,مَعِي مُسَدَّس — I have (on me) a gun.,2026-12-13
+مَعَك,you (masc) have (on you),pseudo-verb,possession,مَعَك قَلَم؟ — Do you (masc) have (on you) a pen?,2026-12-13
+مَعِك,you (fem) have (on you),pseudo-verb,possession,مَعِك وَرَقَة؟ — Do you (fem) have (on you) a piece of paper?,2026-12-13
+مَعْهَا,she has (on her),pseudo-verb,possession,مَعْهَا مَصَارِي؟ — Does she have (on her) money?,2026-12-13
+مَعْكُم,you (plural) have (on you),pseudo-verb,possession,مَعْكُم سَبِع مُسَدَّسَات — Y'all have (on you) seven guns.,2026-12-13
+مَعْهُم,they have (on them),pseudo-verb,possession,مَعْهُم سْلَاح؟ — Do they have weapons (on them)?,2026-12-13
+بِدّي,I want,pseudo-verb,verbs,بِدّي ميّ بَس — I only want water.,2026-12-13
+بِدَّك,you (masc) want,pseudo-verb,verbs,إنتَ بِدَّك شي؟ — Do you (masc) want something?,2026-12-13
+بِدِّك,you (fem) want,pseudo-verb,verbs,إنتِ بِدِّك أكِل؟ — Do you (fem) want food?,2026-12-13
+بِدّه,he wants,pseudo-verb,verbs,هو بِدّه سيارة جديدة — He wants a new car.,2026-12-13
+بِدّها,she wants,pseudo-verb,verbs,هي بِدّها تُخْت مُريح — She wants a comfortable bed.,2026-12-13
+بِدُّهُم,they want,pseudo-verb,verbs,بِدُّهُم يْرُوحُوا عَالْحَدِيقَة — They want to go to the park.,2026-12-13
+بَحِبّ/بحِبّ,I love / I like,verb,verbs;feelings,بَحِبّ/بحِبّ العربية — I love Arabic.,2026-12-13
+بَشْرَب/بِشرَب,I drink,verb,verbs;drinks,بَشْرَب/بِشرَب قهوة — I drink coffee.,2026-12-13
+بَرُوح/بِروح,I go,verb,verbs,بَرُوح/بِروح هلق — I go now.,2026-12-13
+رِحْت,I went,verb,verbs,"أَنا مَريض، عَشان هيك ما رِحْت عَالشُّغُل — I'm sick, that's why I didn't go to work.",2026-12-13
+بَشُوف/بْشُوف,I see / I watch,verb,verbs,بَشُوف/بْشُوف السَّيَّارَة — I see the car.,2026-12-13
+بَعْرِف,I know,verb,verbs,أَنا بَعْرِف الكِلْمة — I know the word.,2026-12-13
+عَارِف,knowing / I know (masc),participle,verbs,أَنَا عَارِف وِين الْبَطَّة — I know (am knowing) where the duck is.,2026-12-13
+بَتْذَكَّر/بِتْذَكَّر,I remember,verb,verbs,أَنا بَتْذَكَّر/بِتْذَكَّر هيدي المَدينة — I remember this town.,2026-12-13
+فَهِمت,I understood / I got it,verb,verbs,"ايه، فَهِمت — Yes, I got it.",2026-12-13
+بَدْرُس/بِدْرُس,I study,verb,verbs;school,بَدْرُس/بِدْرُس عَرَبِي — I study Arabic.,2026-12-13
+بَقْدَر,I can,verb,verbs,بَقْدَر آكُل كْتِير — I can eat a lot.,2026-12-13
+بَاكُل,I eat,verb,verbs;food,أَنَا بَاكُل لَحْمِة — I eat meat.,2026-12-13
+آكُل,(to) eat (after بدي / بقدر),verb,verbs;food,كِل سَنة بِدّي آكُل السيفيتشي — Every year I want to eat ceviche.,2026-12-13
+جَرَّبْت,I tried,verb,verbs,جَرَّبْت هاد المَطْعَم — I tried this restaurant.,2026-12-13
+بسكون,I live,verb,verbs;home,بسكون في لُبنان — I live in Lebanon.,2026-12-13
+سَاكِن,living / I live (masc),participle,verbs;home,أَنَا سَاكِن بِالصِّين — I (masc) live in China.,2026-12-13
+سَاكْنِة,living / I live (fem),participle,verbs;home,أَنَا سَاكْنِة قَرِيبة مِن إِمِّي. — I (fem) live near my mom.,2026-12-13
+آحُد,(to) take / have,verb,verbs,ممكن آحُد بيرة — Could I have a beer?,2026-12-13
+أَسْمَع/إِسْمَع,(to) listen,verb,verbs,بِدِّي أَسْمَع/إِسْمَع أَغَانِي أَكْتَر — I want to listen to more songs.,2026-12-13
+أَقْرَا,(to) read,verb,verbs;school,أَنَا بَعْرِف أَقْرَا — I know how to read.,2026-12-13
+يِطْبُخ,(he) cooks / to cook,verb,verbs;food,هُوِّ بِيتْذَكَّر كِيف يِطْبُخ — He remembers how to cook.,2026-12-13
+تِكْتُب,(she) writes / to write,verb,verbs,هِيِّ بْتِعْرِف/بْتَعْرِف كِيف تِكْتُب مْنِيح — She knows how to write well.,2026-12-13
+يِسْبَح,(he) swims / to swim,verb,verbs,بِيقْدَر يِسْبَح بِسُرْعَة — He can swim fast.,2026-12-13
+بْنِتْكَلَّم/مْنِتْكَلَّم,we speak,verb,verbs;language,إحنا بْنِتْكَلَّم/مْنِتْكَلَّم إِنْجْلِيزِي — We speak English.,2026-12-13
+بِيْقُول,he says,verb,verbs,بِيْقُول إِنَّك مَجْنُون — He says you (masc.) are crazy.,2026-12-13
+بِيِعْمَل,he does,verb,verbs,بِيِعْمَل هَيْك كْتِير — He does that a lot.,2026-12-13
+نَجَح,he passed / succeeded,verb,verbs;school,هُوَّ مَبْسوط لأَنُّو نَجَح — He's happy because he passed.,2026-12-13
+كَان,was (he was),verb,verbs;time,هو كَان جُوعَان — He was hungry.,2026-12-13
+كُنْت,I was / you (masc) were,verb,verbs;time,أنا كُنْت تَعْبَان إمْبَارِح — I was tired yesterday.,2026-12-13
+نَايْمِة,sleeping (fem),participle,verbs,الْحَجِّة نَايْمِة — My mom (the old lady) is sleeping.,2026-12-13
+وَلَد,boy,noun,people,الوَلَد مْنيح — The boy is good / fine.,2026-12-13
+وْلَاد,boys / kids,noun,people;plural,الْوْلَاد بِالْمَسْبَح — The boys are at the pool.,2026-12-13
+بِنت,girl / daughter,noun,people;family,البِنت مْنيحة — The girl is good / fine.,2026-12-13
+شَباب,guys / young people,noun,people;plural,الشَّبَاب بِيْحِبُّوا الْكُورَة — Young people love soccer.,2026-12-13
+صَبِيِّة,young woman / miss (familiar),noun,people,أُخْتُه صَبِيِّة مْنِيحَة — His sister is a nice young woman.,2026-12-13
+صَبَايَا,girls / young women (familiar),noun,people;plural,الصَّبَايَا رَاحُوا عَالْحَفْلِة — The girls went to the party.,2026-12-13
+رِجّال,man,noun,people,هَداك رِجّال مَجْنُون — That is a crazy man.,2026-12-13
+زْلَام,men,noun,people;plural,الزّْلَام مَجَانِين — The men are crazy.,2026-12-13
+مَرَة,woman,noun,people,هُوِّ عَارِف اسْم الْمَرَة — He knows the woman's name.,2026-12-13
+مَرْت,wife,noun,family,مَرْتي جَوْعانة — My wife is hungry.,2026-12-13
+شَخْص,person,noun,people,هي شَخْص طَيّبة — She's a good/kind-hearted person.,2026-12-13
+ناس,people,noun,people,بِتْشُوف النَّاس مِن شُبَّاكْها — She watches the people from her window.,2026-12-13
+أَطْفال,children,noun,people;plural,الأَطْفال بَرْدانين — The children are cold.,2026-12-13
+رفيق,friend / boyfriend,noun,people,رفيقي/صاحبي طويل — My friend; my boyfriend is tall.,2026-12-13
+رفيقة,friend / girlfriend (fem),noun,people,رفيقتي/صاحِبتي قَصيرة — My friend; my girlfriend is short.,2026-12-13
+صاحِب,friend / boyfriend,noun,people,رفيقي/صاحبي طويل — My friend; my boyfriend is tall.,2026-12-13
+صاحِبة,friend / girlfriend (fem),noun,people,صاحبتي بتِشرَب كتير — My friend (fem) drinks a lot.,2026-12-13
+صديق,friend,noun,people,هو صديق طَيِّب — He's a good/kind-hearted friend.,2026-12-13
+جار,neighbor (masc),noun,people,وين جاري — Where is my neighbor (male),2026-12-13
+جارة,neighbor (fem),noun,people,عندي جارة جديدة — I have a new neighbor (fem).,2026-12-13
+أُسْتَاذ,professor (masc),noun,people;school,أُسْتَاذِي جِدِّي — My professor (male) is serious.,2026-12-13
+إِستاذة,professor (fem),noun,people;school,إِستاذتي مُمْتِعة — My professor (female) is fun,2026-12-13
+مُعَلِّم,teacher (masc),noun,people;school,المُعَلِّم بِالمَدرَسَة — The teacher is in the school,2026-12-13
+مْعَلّْمِة,teacher (fem),noun,people;school,السِّتّ هُدَى مْعَلّْمِة مْنِيحَة — Miss Huda is a good teacher.,2026-12-13
+مْعَلّْمِين,teachers,noun,people;school;plural,الْمْعَلّْمِين بْيِكْتْبُوا كُتُب مْنِيحَة — The teachers write good books.,2026-12-13
+مُهَنْدْسِين,engineers,noun,people;work;plural,الْمُهَنْدْسِين بْيِكْتْبُوا الْخُطَط — The engineers write the plans.,2026-12-13
+مُمَثِّلة,actress,noun,people;work,المُمَثِّلة تَعْبانة — The actress is tired.,2026-12-13
+حَلّاق,barber,noun,people;work,انت بْتِتْذَكَّر الحَلّاق — You (masc) remember the barber.,2026-12-13
+كُومِيدِي,comedian,noun,people;work,هُوِّ كُومِيدِي مَغْرِبِي — He is a Moroccan comedian.,2026-12-13
+أخ,brother (also: bro),noun,family,هادا أخي — This is my brother.,2026-12-13
+أخت,sister,noun,family,هيدي أختي — This is my sister.,2026-12-13
+أب,father,noun,family,أبي بِيشرَب قهوة — My father drinks coffee.,2026-12-13
+إِمّ,mom,noun,family,أَنَا سَاكْنِة قَرِيبة مِن إِمِّي. — I (fem) live near my mom.,2026-12-13
+عِيلِة,family,noun,family,فِي أَرْبَعْطَعْشَر عِيلِة بِشَارِعِي — There's 14 families on my street.,2026-12-13
+أبو,father of (used as a title),noun,family;courtesy,"أبو ألِكس، كيفَك؟ — Father of Alex, how are you?",2026-12-13
+أم,mother of (used as a title),noun,family;courtesy,"أم جوش، شو في ما فيه؟ — Mother of Josh, what's up?!",2026-12-13
+أَبُو الشَّبَاب,buddy / man (addressing a guy),phrase,people;courtesy,"أَبُو الشَّبَاب، مُمْكِن فِنْجَان قَهْوِة؟ — Buddy, can I get a cup of coffee?",2026-12-13
+عَمُّو,uncle (polite address to an older man),noun,people;courtesy,"اللّٰه يْخَلِّيك يَا عَمُّو — Thank you so much, uncle.",2026-12-13
+خَالْتِي,auntie (polite address to an older woman),noun,people;courtesy,"اللّٰه يْخَلِّيكِي يَا خَالْتِي — Thank you so much, auntie.",2026-12-13
+سِتّ,miss / lady,noun,people;courtesy,"يَا سِتّ، مَا فْهِمْت — Miss, I didn't understand.",2026-12-13
+حَجّ,sir / old man (respectful; lit. pilgrim),noun,people;courtesy,"تْفَضَّل يَا حَجّ — Go ahead, sir (older man).",2026-12-13
+حَجِّة,old lady / mom (respectful; lit. pilgrim),noun,people;courtesy,الْحَجِّة سَاكْنِة جَنْبْنَا — The old lady lives next to us.,2026-12-13
+حاجي,sir (title before an older man's name),noun,people;courtesy,مرحبا حاجي يوسف — Hello sir (older man) Youssef.,2026-12-13
+اِسْم,name,noun,people,شُو اِسْمَك؟ — What's your (masc) name?,2026-12-13
+بَيْت,house / home,noun,home,هادا البيت كبير — This is a big house.,2026-12-13
+غُرفة,room,noun,home,ما فيه كرسي بالغُرفة — There's no chair in the room.,2026-12-13
+غُرَف,rooms,noun,home;plural,البِناية فيها غُرَف كْتير — The building has a lot of rooms.,2026-12-13
+مَطبَخ,kitchen,noun,home,فيه راديو بِالمَطبَخ — There's a radio in the kitchen.,2026-12-13
+صالون,living room,noun,home,ما فيه كتاب بالصالون — There isn't a book in the living room.,2026-12-13
+حَمّام,bathroom,noun,home,وين الحَمّام؟ — Where is the bathroom?,2026-12-13
+حِيط,wall,noun,home,ما فيها ساعة عالحِيط — There is no clock on the wall.,2026-12-13
+شُبَّاك,window,noun,home,أنا بَشُوف/بْشُوف زُّهُور مِن شُبَّاكِي — I see flowers from my window.,2026-12-13
+شَقّة,apartment,noun,home,هي بِدّها شَقّة حِلوة — She wants a nice apartment.,2026-12-13
+تُخْت,bed,noun,home,هي بِدّها تُخْت مُريح — She wants a comfortable bed.,2026-12-13
+فِرَاش,bed,noun,home,هي بِتروح ع الفِرَاش بالصبح — She goes to bed in the morning.,2026-12-13
+كرسي,chair,noun,home;objects,فيها شنطة تحت الكرسي — There is a bag under the chair.,2026-12-13
+طَّاوْلِة,table,noun,home;objects,الطَّاوْلِة وَاسْعَة — The table is spacious.,2026-12-13
+ثلاجة,fridge (also تلّاجة),noun,home;objects,فيه لَحم بالثلاجة — There is meat in the fridge.,2026-12-13
+راديو,radio,noun,objects,فيه راديو بِالمَطبَخ — There's a radio in the kitchen.,2026-12-13
+ساعة,clock / watch,noun,objects,فيها ساعة بِبيتي — There is a clock in my house.,2026-12-13
+شَنطة,bag,noun,objects,ما عَندي شَنطة جْديدة — I don't have a new bag.,2026-12-13
+زجاجة,bottle,noun,objects,ما فيها بيرة بالزجاجة — There's no beer in the bottle.,2026-12-13
+كْتاب,book,noun,objects;school,إِنتِ بِتحِبّي كْتابِك — You (fem) love your book.,2026-12-13
+كُتُب,books,noun,objects;school;plural,الْمْعَلّْمِين بْيِكْتْبُوا كُتُب مْنِيحَة — The teachers write good books.,2026-12-13
+صَّفْحَة,page,noun,objects;school,هيدي الصَّفْحَة شَيِّقَة — This page is interesting.,2026-12-13
+وَرَقَة,piece of paper,noun,objects;school,معِي وَرَقَة وَحْدَة بَس — I only have one paper (piece),2026-12-13
+قَلَم,pen,noun,objects;school,مَعَك قَلَم؟ — Do you (masc) have (on you) a pen?,2026-12-13
+طليفون,phone,noun,objects,نمرة طليفوني ــــــــــــ — My phone number is ______,2026-12-13
+نمرة,number (phone number),noun,objects,نمرة طليفوني ــــــــــــ — My phone number is ______,2026-12-13
+كُمبيوتر,computer,noun,objects,بِتْشُوفِي الكُمبيوتر؟ — Do you (fem) see the computer?,2026-12-13
+صورة,picture,noun,objects,بْتِتْذَكَّري هاي الصورة؟ — Do you (fem) remember this picture?,2026-12-13
+خاتِم,ring,noun,objects;clothing,هادا الخاتِم حِلو لأَنُّو ضَخْم — This ring is beautiful because it's huge.,2026-12-13
+فُسْتان,dress,noun,clothing,جَرَّبَت فُسْتان جْديد — She tried on a new dress.,2026-12-13
+حْجَاب,hijab,noun,clothing,حْجَابِي بُنِّي — My hijab is brown.,2026-12-13
+وِشاح,scarf,noun,clothing,الوِشاح غامِق — The scarf is dark.,2026-12-13
+مُسَدَّس,gun / pistol,noun,objects,مَعِي مُسَدَّس — I have (on me) a gun.,2026-12-13
+مُسَدَّسَات,guns / pistols,noun,objects;plural,مَعْكُم سَبِع مُسَدَّسَات — Y'all have (on you) seven guns.,2026-12-13
+سْلَاح,weapons / arms,noun,objects,مَعْهُم سْلَاح؟ — Do they have weapons (on them)?,2026-12-13
+بَارَيْن,two barbells,noun,objects;dual,فِي بَارَيْن بِالْجِيم — There's two barbells at the gym.,2026-12-13
+خُبِز,bread,noun,food,عندي خُبِز — I have bread.,2026-12-13
+دجاج,chicken (also جاج),noun,food,ما عندي دجاج — I don't have chicken.,2026-12-13
+لَحم,meat (also لَحْمِة),noun,food,فيه لَحم بالثلاجة — There is meat in the fridge.,2026-12-13
+أكِل,food (also أَكْل),noun,food,إنتِ بِدِّك أكِل؟ — Do you (fem) want food?,2026-12-13
+بيتزا,pizza,noun,food,في شي غريب عالبيتزا — There is something weird on the pizza.,2026-12-13
+قْرِيدِس,shrimp,noun,food,إِنْتَ بْتَاكُل قْرِيدِس — You (masc) eat shrimp.,2026-12-13
+خُضَار,vegetables,noun,food,إِنْتِ بْتَاكْلِي كْتِير خُضَار — You (fem) eat a lot of vegetables.,2026-12-13
+جِبْنِة,cheese,noun,food,فِي جِبْنِة كْتِير بِفَرَنْسَا — In France there is a lot of cheese.,2026-12-13
+السيفيتشي,ceviche,noun,food,كِل سَنة بِدّي آكُل السيفيتشي — Every year I want to eat ceviche.,2026-12-13
+سِكَّر,sugar,noun,food,بدي سِكَّر — I want sugar.,2026-12-13
+وسط,medium,adjective,food;drinks,بدي شاي سِكَّر وسط — I want tea with medium sugar.,2026-12-13
+عشاء,dinner,noun,food,هي بِتروح ع العشاء باللّيل — She goes to dinner at night.,2026-12-13
+شاي,tea,noun,drinks,بِدّي شاي بَس — I only want tea.,2026-12-13
+قهوة,coffee (also قَهْوِة),noun,drinks,في قهوة؟ — Is there coffee?,2026-12-13
+فِنْجَان,cup (coffee cup),noun,drinks;objects,"أَبُو الشَّبَاب، مُمْكِن فِنْجَان قَهْوِة؟ — Buddy, can I get a cup of coffee?",2026-12-13
+ميّ,water (also مَي),noun,drinks,بِدّي ميّ بَس — I only want water.,2026-12-13
+حليب,milk,noun,drinks,بَحِبّ/بحِبّ الحليب — I love milk.,2026-12-13
+عَصِير,juice,noun,drinks,بِنْتِي بِتْحِبّ الْعَصِير — My daughter loves juice.,2026-12-13
+بيرة,beer,noun,drinks,بَشْرَب/بِشْرَب بيرة — I drink beer,2026-12-13
+واين,wine,noun,drinks,"بدها مَي، مِش واين — She wants water, not wine.",2026-12-13
+صودا,soda,noun,drinks,بتِشرَبي صودا باردة — You (fem) drink cold soda.,2026-12-13
+كحول,alcohol,noun,drinks,سيمون مِش بِيشرَب كحول — Simon doesn't drink alcohol.,2026-12-13
+مَشْرُوب,drink,noun,drinks,فِي بَسّ مَشْرُوب وَاحِد بِالتَّلَّاجَة — There's only one drink in the fridge.,2026-12-13
+مدينة,city,noun,places,أنا مِن مدينة نيو هافِن — I'm from the city of New Haven.,2026-12-13
+جامعة,university,noun,places;school,أنا في جامعة ياله — I'm in Yale university.,2026-12-13
+مَدرَسة,school,noun,places;school,المُعَلِّم بِالمَدرَسَة — The teacher is in the school,2026-12-13
+صَفّ,class / classroom,noun,places;school,وين صَفّي — Where is my class?,2026-12-13
+شّارِع,street,noun,places,سَيّارَتي بِالشّارِع — My car is in the street.,2026-12-13
+مَختَبَر,lab,noun,places;work,هو بِيروح ع المَختَبَر — He goes to the lab.,2026-12-13
+مِتحف,museum,noun,places,هي بِتروح ع المِتحف — She goes to the museum.,2026-12-13
+سُّوق,market,noun,places,لَازِم يْرُوح عَ السُّوق — He needs to go to the market.,2026-12-13
+سُّوبَرْمَارْكِت,supermarket,noun,places,لَازِم أَرُوح/رُوح عَ السُّوبَرْمَارْكِت — I need to go to the supermarket.,2026-12-13
+مَكْتَبِة,library,noun,places;school,همّه بْيُدُرْسُوا بِالْمَكْتَبِة — They study at the library.,2026-12-13
+كَافِيه,cafe,noun,places,مُمْكِن سَارَة تْرُوح عَ الكَافِيه؟ — Can Sara go to the cafe?,2026-12-13
+مَطْعَم,restaurant,noun,places;food,جَرَّبْت هاد المَطْعَم — I tried this restaurant.,2026-12-13
+حَديقة,park,noun,places,أَنا قَريب مِن الحَديقة — I am near the park.,2026-12-13
+مَسْبَح,swimming pool,noun,places,الْوْلَاد بِالْمَسْبَح — The boys are at the pool.,2026-12-13
+جِيم,gym,noun,places,فِي بَارَيْن بِالْجِيم — There's two barbells at the gym.,2026-12-13
+بِناية,building,noun,places,أَنا بَشُوف/بْشُوف البِناية — I see the building.,2026-12-13
+مِنْطَقِة,region / area,noun,places,هَديك مِنْطَقِة مُثِيرِة لِلِاهْتِمَام — That is an interesting region.,2026-12-13
+مَزْرَعة,farm,noun,places,مَزْرَعِتْهُم هَادْيِة — Their farm is peaceful.,2026-12-13
+شِرْكِة,company / business,noun,places;work,شِرْكِتْكُم مُمْتَازِة — Your (plural) company is great.,2026-12-13
+مُنَظَّمِة,organization,noun,work,هَادِي مُنَظَّمِة بْرِيطَانِيِّة — This is a British organization.,2026-12-13
+طريق,road / way,noun,places,هادا الطريق طويل — This road is long.,2026-12-13
+دُوَل,countries / states,noun,places;plural,فِي تْلَات دُوَل جَنْب بَاكِسْتَان — There are three countries next to Pakistan.,2026-12-13
+عَالَم,world,noun,places,فِي نَفْط سْعُودِي كْتِير بِالْعَالَم — There is a lot of Saudi oil in the world.,2026-12-13
+لُبنان,Lebanon,proper noun,countries,بسكون في لُبنان — I live in Lebanon.,2026-12-13
+العِراق,Iraq,proper noun,countries,العِراق بَعيد عَن الأُرْدُن — Iraq is far from Jordan.,2026-12-13
+الأُرْدُن,Jordan,proper noun,countries,العِراق بَعيد عَن الأُرْدُن — Iraq is far from Jordan.,2026-12-13
+الصِّين,China,proper noun,countries,أَنَا سَاكِن بِالصِّين — I (masc) live in China.,2026-12-13
+مَصْر,Egypt,proper noun,countries,هِيِّ سَاكْنِة بْمَصْر — She lives in Egypt.,2026-12-13
+الْيَمَن,Yemen,proper noun,countries,كِلّ سِنِة بِتْرُوح عَالْيَمَن — Every year she goes to Yemen.,2026-12-13
+كَنَدا,Canada,proper noun,countries,إنتِ بِتروحي ع كَنَدا بِالخَرِيف — You (fem) go to Canada in the fall.,2026-12-13
+مَكسِيك,Mexico,proper noun,countries,بِتروحي ع مَكسِيك بِالشِّتَا — You (fem) go to Mexico in the winter.,2026-12-13
+بَاكِسْتَان,Pakistan,proper noun,countries,فِي تْلَات دُوَل جَنْب بَاكِسْتَان — There are three countries next to Pakistan.,2026-12-13
+السَّعُودِيِّة,Saudi Arabia,proper noun,countries,السَّعُودِيِّة شُوب كْتِير — Saudi Arabia is very hot.,2026-12-13
+فَرَنْسَا,France,proper noun,countries,فِي جِبْنِة كْتِير بِفَرَنْسَا — In France there is a lot of cheese.,2026-12-13
+فَلَسْطِين,Palestine,proper noun,countries,فَلَسْطِين مُحْتَلِّة — Palestine is occupied.,2026-12-13
+النِّيل,the Nile,proper noun,places,النِّيل بْمَصْر — The Nile is in Egypt.,2026-12-13
+باص,bus,noun,transport,الباص بِالمدينة — The bus is in the city.,2026-12-13
+أوتوبيس,bus,noun,transport,الأوتوبيس كبير — The bus is big.,2026-12-13
+سَيّارة,car,noun,transport,هو بِدّه سيارة جديدة — He wants a new car.,2026-12-13
+سَيَّارَات,cars,noun,transport;plural,عِنْدْهُم سَيَّارَات كْتِير — They have a lot of cars.,2026-12-13
+دَّرّاجة,bike,noun,transport,هاي الدَّرّاجة هي الأَحْسَن لأَنْها سَريعة — This bike is the best because it's fast.,2026-12-13
+قَارْبَيْن,two boats,noun,transport;dual,بِيْشُوفُوا قَارْبَيْن — They see two boats.,2026-12-13
+كلب,dog,noun,animals,هَادا الكلب كْبير — This dog is big.,2026-12-13
+قطّ,cat,noun,animals,قطّها بِبَيتي — Her cat (male) is in my house.,2026-12-13
+قِطّة,cat (fem),noun,animals,القِطّة عَطْشانة — The cat is thirsty.,2026-12-13
+بِسة,cat,noun,animals,بدي بِسة واحدة بَس — I only want one cat.,2026-12-13
+حَيَوَان,animal,noun,animals,الحَيَوَان أبيض — The animal is white.,2026-12-13
+حَيَوَانَات أَلِيفَة,pets,phrase,animals;plural,"آه، عِنْدنَا حَيَوَانَات أَلِيفَة — Yes, we have pets.",2026-12-13
+حِصان,horse (also حْصَان),noun,animals,ليش الحِصان أخضر — Why is the horse green?,2026-12-13
+حْصَانَيْن,two horses,noun,animals;dual,عِنْدِي حْصَانَيْن — I have two horses.,2026-12-13
+فيل,elephant,noun,animals,الفيل عَطْشان — The elephant is thirsty.,2026-12-13
+بَطَّة,duck,noun,animals,أَنَا عَارِف وِين الْبَطَّة — I know (am knowing) where the duck is.,2026-12-13
+جَمَل,camel,noun,animals,بِنْشُوف/مْنْشُوف جَمَل وَاحِد بَسّ — We see only one camel.,2026-12-13
+زهرة,flower,noun,nature,هَيدي الزهرة حْلوة — This flower is pretty.,2026-12-13
+زُّهُور,flowers,noun,nature;plural,أنا بَشُوف/بْشُوف زُّهُور مِن شُبَّاكِي — I see flowers from my window.,2026-12-13
+وردة,flower / rose,noun,nature,فيها وردة واحدة بالنبتة بَس — There's only one flower on the plant.,2026-12-13
+نبتة,plant,noun,nature,فيها وردة واحدة بالنبتة بَس — There's only one flower on the plant.,2026-12-13
+شَجَرَة,tree,noun,nature,بِتْشُوف الشَّجَرَة عَ قِمَّة الجَبَل — She sees the tree on top of the mountain.,2026-12-13
+جَبَل,mountain,noun,nature;places,بِتْشُوف الجَبَل؟ — Do you (masc) see the mountain?,2026-12-13
+قِمَّة,top / peak,noun,nature,بِتْشُوف الشَّجَرَة عَ قِمَّة الجَبَل — She sees the tree on top of the mountain.,2026-12-13
+رَاس,head / top,noun,nature;body,بَشُوف/بْشُوف سِتّ دُوَل مِن رَاس الْجَبَل — I see six countries from the top of the mountain.,2026-12-13
+بَحْر,sea,noun,nature;places,المَدينة قَريبة مِن البَحْر — The city is close to the sea.,2026-12-13
+سَما,sky,noun,nature,السَما غامِقة — The sky is dark.,2026-12-13
+جَوّ,weather,noun,weather,كيف الجَوّ؟ — How is the weather?,2026-12-13
+بَرْد,cold (noun),noun,weather,الْبَرْد مِشْكِلِة — The cold is a problem.,2026-12-13
+نَفْط,oil (crude),noun,nature,فِي نَفْط سْعُودِي كْتِير بِالْعَالَم — There is a lot of Saudi oil in the world.,2026-12-13
+يَوم,day,noun,time,بَرُوح/بِروح عالشِغِل كل يَوم — I go to work every day.,2026-12-13
+اليَوم,today,adverb,time,أَنا حَرّان اليَوْم — I'm hot today.,2026-12-13
+بُكْرَا,tomorrow,adverb,time,بُكْرَا الْاِتْنِين — Tomorrow is Monday.,2026-12-13
+بَعْد بُكْرَا,the day after tomorrow,phrase,time,بَعْد بُكْرَا الْأَرْبْعَا — The day after tomorrow is Wednesday.,2026-12-13
+امْبَارِح,yesterday,adverb,time,امْبَارِح كَان الْخَمِيس — Yesterday was Thursday.,2026-12-13
+اول امبارح,the day before yesterday,phrase,time,اول امبارح كَان الْجُمْعَة — The day before yesterday was Friday.,2026-12-13
+هلق,now (also هَلَّأ),adverb,time,بَرُوح/بِروح هلق — I go now.,2026-12-13
+صَّباح,morning,noun,time,عندي دَرس عَرَبي بِالصَّباح — I have an Arabic lesson in the morning.,2026-12-13
+صُّبُح,morning,noun,time,إحنا بِنْرُوح/مْنْرُوح عَالْمَدْرَسِة بِالصُّبُح — We go to school in the morning.,2026-12-13
+ليل,night,noun,time,هي بِتروح ع العشاء باللّيل — She goes to dinner at night.,2026-12-13
+لَيْلة,night (a single night),noun,time,لأَنْها لَيْلة غَريبة — Because it's a weird night.,2026-12-13
+دِقِيقَة,minute,noun,time,بَس دِقِيقَة — Just a minute.,2026-12-13
+أُسْبُوع,week,noun,time,هَادا الْأُسْبُوع كَان طَوِيل. — This week was long.,2026-12-13
+سَنة,year (also سِنِة),noun,time,أَنا بَرُوح/بِروح عَالعِراق كِل سَنة — I go to Iraq every year.,2026-12-13
+صيف,summer,noun,time;seasons,بِتروح ع إنديانا بالصيف — You (masc) go to Indiana in the summer.,2026-12-13
+خَرِيف,fall / autumn,noun,time;seasons,إنتِ بِتروحي ع كَنَدا بِالخَرِيف — You (fem) go to Canada in the fall.,2026-12-13
+شِّتَا,winter,noun,time;seasons,بِتروحي ع مَكسِيك بِالشِّتَا — You (fem) go to Mexico in the winter.,2026-12-13
+رَّبِيع,spring,noun,time;seasons,هُوَّ بِيروح عَ الْبَيْت بِالرَّبِيع — He goes home in the spring.,2026-12-13
+الْأَحَد,Sunday,noun,time;days,الْيُوم الْأَحَد — Today is Sunday.,2026-12-13
+الْاِتْنِين,Monday,noun,time;days,بُكْرَا الْاِتْنِين — Tomorrow is Monday.,2026-12-13
+التَّلَاتَا,Tuesday,noun,time;days,عِنْدِي دَرْس يُوم التَّلَاتَا — I have class on Tuesday.,2026-12-13
+الْأَرْبْعَا,Wednesday,noun,time;days,بَعْد بُكْرَا الْأَرْبْعَا — The day after tomorrow is Wednesday.,2026-12-13
+الْخَمِيس,Thursday,noun,time;days,عِنْدِي مُحَاضْرَة يُوم الْخَمِيس — I have a lecture on Thursday.,2026-12-13
+الْجُمْعَة,Friday,noun,time;days,اول امبارح كَان الْجُمْعَة — The day before yesterday was Friday.,2026-12-13
+السَّبْت,Saturday,noun,time;days,رَاح أَرُوح/رُوح عَحَفْلِة يُوم السَّبْت — I'm going to a party on Saturday.,2026-12-13
+دَرس,lesson / class,noun,school,عندي دَرس عَرَبي بِالصَّباح — I have an Arabic lesson in the morning.,2026-12-13
+وَظيفة,homework,noun,school,عَندي وَظيفة — I have homework.,2026-12-13
+سُؤال,question,noun,school,عندي سُؤال — I have a question.,2026-12-13
+مُحَاضْرَة,lecture,noun,school,عِنْدِي مُحَاضْرَة يُوم الْخَمِيس — I have a lecture on Thursday.,2026-12-13
+مُحَاضَرْتَيْن,two lectures,noun,school;dual,عِنْدِي مُحَاضَرْتَيْن يُوم الْاِتْنِين — I have lectures (two) on Monday.,2026-12-13
+مُحَاضَرَات,lectures,noun,school;plural,كَان عِنْدِي مُحَاضَرَات يُوم الإتنين — I had lectures (3 or more) on Monday.,2026-12-13
+كِلْمة,word,noun,school;language,هاي كِلْمة جْديدة — This is a new word.,2026-12-13
+جُمْلة,sentence,noun,school;language,هاي الجُمْلة طَويلة — This sentence is long,2026-12-13
+تَّمْرين,exercise,noun,school,هاد التَّمْرين صَعْب — This exercise is difficult,2026-12-13
+مفردات,vocabulary,noun,school;language,بِدّي مفردات منيحة — I want a good vocabulary.,2026-12-13
+جَوَاب,answer,noun,school,هَداك الْجَوَاب غَلَط — That answer is wrong.,2026-12-13
+عِلم,knowledge,noun,school,إنتَ بِدَّك عِلم؟ — Do you (masc) want knowledge?,2026-12-13
+قِراية,reading,noun,school,أنتَ بِتحِبّ القِراية — You (masc) love reading.,2026-12-13
+أَدَب,literature,noun,school,بْيِقْرَا أَدَب عَرَبِي — He reads Arabic literature.,2026-12-13
+قَصِيدَة,poem,noun,school,إنتِ بِدِّك قَصِيدَة؟ — Do you (fem) want a poem?,2026-12-13
+قِصَّة,story,noun,school,بَحِبّ/بحِبّ هَديك الْقِصَّة — I like that story.,2026-12-13
+لُغة,language,noun,language,اللُغة العربية مِش لغة سهلة — Arabic isn't an easy language.,2026-12-13
+فن,art,noun,school,شو هو الفن؟ — What is art?,2026-12-13
+فَصِل,act (of a play),noun,school,كيف الفَصِل الأَوَّل؟ — How is the first act?,2026-12-13
+شِغِل,work / job (also شُغُل),noun,work,كيف الشِّغِل — How is work?,2026-12-13
+ميزانيّة,budget,noun,work,شو هي الميزانيّة المنيحة — What is a good budget?,2026-12-13
+خُطَط,plans,noun,work;plural,الْمُهَنْدْسِين بْيِكْتْبُوا الْخُطَط — The engineers write the plans.,2026-12-13
+انْتِخَابَات,elections,noun,plural,عِنْدْنَا انْتِخَابَات هَلَّأ — We have elections right now.,2026-12-13
+مَصاري,money,noun,objects,ما فيه كتير مصاري بِبيتي — There isn't a lot of money in my house.,2026-12-13
+أَخْبار,news,noun,phrases,عَندي أَخْبار مْنيحة — I have good news!,2026-12-13
+خَبَر,news (a piece of news),noun,phrases,إِحْنا زَعْلانين مِن الخَبَر — We're upset about the news,2026-12-13
+سَّبَب,reason,noun,phrases,ما بَعْرِف السَّبَب — I don't know the reason.,2026-12-13
+مِشْكِلِة,problem,noun,phrases,الْبَرْد مِشْكِلِة — The cold is a problem.,2026-12-13
+فِيلم,movie,noun,entertainment,لَازِم يْشُوف فِيلم — He needs to watch a movie.,2026-12-13
+أَغَانِي,songs,noun,entertainment;plural,بِدِّي أَسْمَع/إِسْمَع أَغَانِي أَكْتَر — I want to listen to more songs.,2026-12-13
+حَفْلة,party,noun,entertainment,الحَفْلة حِلْوة لأَنِّك هون — The party is fun because you're (fem) here.,2026-12-13
+كُورَة,soccer / ball,noun,entertainment,إِنْتُو بِتْشُوفُوا كُورَة — You (plural) watch soccer.,2026-12-13
+كُرَة القَدَم,soccer (football),noun,entertainment,بِيشُوف كُرَة القَدَم كِل يُوم — He watches soccer everyday.,2026-12-13
+كُرة,ball,noun,objects,الكُرة سَوْداء — The ball is black.,2026-12-13
+شْجار,fight,noun,phrases,هو بِدّه شْجار؟ — Does he want a fight?,2026-12-13
+جِسْم,body,noun,body;health,شو هو الجِسْم — What is the body?,2026-12-13
+صَحة,health,noun,health,كيف صَحتَك — How is your (male) health.,2026-12-13
+كْبير,big,adjective,descriptions,هَادا الكلب كْبير — This dog is big.,2026-12-13
+صغيرة,small (fem),adjective,descriptions,هيدي بنت صغيرة — This is a small girl,2026-12-13
+طويل,tall / long,adjective,descriptions,هادا الطريق طويل — This road is long.,2026-12-13
+قَصيرة,short (fem),adjective,descriptions,رفيقتي/صاحِبتي قَصيرة — My friend; my girlfriend is short.,2026-12-13
+حِلو,pretty / nice / cute,adjective,descriptions,هادا الخاتِم حِلو لأَنُّو ضَخْم — This ring is beautiful because it's huge.,2026-12-13
+حَلو,sweet,adjective,descriptions;food,بدّي شي حَلو — I want something sweet.,2026-12-13
+مْنيح,good / fine,adjective,descriptions,الوَلَد مْنيح — The boy is good / fine.,2026-12-13
+طَيِّب,good / kind-hearted,adjective,descriptions,هو صديق طَيِّب — He's a good/kind-hearted friend.,2026-12-13
+جْديد,new,adjective,descriptions,جَرَّبَت فُسْتان جْديد — She tried on a new dress.,2026-12-13
+جِدِّي,serious,adjective,descriptions,أُسْتَاذِي جِدِّي — My professor (male) is serious.,2026-12-13
+مُمْتِعة,fun (fem),adjective,descriptions,إِستاذتي مُمْتِعة — My professor (female) is fun,2026-12-13
+جاهِز,ready,adjective,descriptions,أنا جاهِز — I'm (masc) ready,2026-12-13
+مُريح,comfortable,adjective,descriptions,هي بِدّها تُخْت مُريح — She wants a comfortable bed.,2026-12-13
+وَرِخ,smelly / dirty,adjective,descriptions,أنا جنب شي وَرِخ — I'm next to something smelly/dirty.,2026-12-13
+غلط,wrong,adjective,descriptions,في شي غلط — Something is wrong.,2026-12-13
+مكسور,broken,adjective,descriptions,في شي مكسور — Something is broken.,2026-12-13
+غريب,weird / strange,adjective,descriptions,في شي غريب عالبيتزا — There is something weird on the pizza.,2026-12-13
+فظيع,awful / terrible,adjective,descriptions,مش فظيع — It's not awful.,2026-12-13
+صعب,difficult,adjective,descriptions,مش صعب — It's not difficult.,2026-12-13
+سهل,easy,adjective,descriptions,هادا سهل — This is easy.,2026-12-13
+وَاسيع,spacious,adjective,descriptions,هو عنده بيت وَاسيع — He has a spacious house.,2026-12-13
+شَيِّقَة,interesting (fem),adjective,descriptions,هيدي الصَّفْحَة شَيِّقَة — This page is interesting.,2026-12-13
+مُثِيرِة لِلِاهْتِمَام,interesting (fem),phrase,descriptions,هَديك مِنْطَقِة مُثِيرِة لِلِاهْتِمَام — That is an interesting region.,2026-12-13
+مُفيد,useful,adjective,descriptions,بَحِبّ/بحِبّ هاد الراديو لأَنُّو مُفيد — I like this radio because it's useful.,2026-12-13
+أَحْسَن,best / better,adjective,descriptions,هاي الدَّرّاجة هي الأَحْسَن لأَنْها سَريعة — This bike is the best because it's fast.,2026-12-13
+سَريعة,fast (fem),adjective,descriptions,السَّيّارة سَريعة لأَنْها جْديدة — The car is fast because it's new.,2026-12-13
+ضَخْم,huge,adjective,descriptions,هادا الخاتِم حِلو لأَنُّو ضَخْم — This ring is beautiful because it's huge.,2026-12-13
+لَذيذ,delicious,adjective,descriptions;food,"الأَكْل لَذيذ، عَشان هيك بَحِبُّه/بْحِبُّه — The food is delicious, that's why I like it.",2026-12-13
+حارّ,hot (weather) / spicy (food),adjective,descriptions;weather,"الجَوّ حارّ، عَشان هيك بَشْرَب/بِشْرَب مَي كْتير — The weather is hot, that's why I drink a lot of water.",2026-12-13
+بارِد,cold,adjective,descriptions;weather,هي بَرْدانة لأَنّه الجَوّ بارِد — She's cold because the weather is cold.,2026-12-13
+شُوب,hot (weather),adjective,descriptions;weather,السَّعُودِيِّة شُوب كْتِير — Saudi Arabia is very hot.,2026-12-13
+لَطِيف,nice / pleasant / friendly,adjective,descriptions;weather,الْجَوّ لَطِيف — The weather is nice/pleasant.,2026-12-13
+قَريب,near / close,adjective,descriptions;places,أَنا قَريب مِن الحَديقة — I am near the park.,2026-12-13
+بَعيد,far,adjective,descriptions;places,المَطْعَم بَعيد عَن البَيت — The restaurant is far from the house.,2026-12-13
+أَخير,last,adjective,descriptions,الكِتاب الأَخير مْنيح — The last book is good.,2026-12-13
+أَوَّل,first,adjective,descriptions,كيف الفَصِل الأَوَّل؟ — How is the first act?,2026-12-13
+مَجْنُون,crazy,adjective,descriptions,هَداك رِجّال مَجْنُون — That is a crazy man.,2026-12-13
+مَجَانِين,crazy (plural),adjective,descriptions;plural,إِنْتُو مَجَانِين — You all (plural) are crazy.,2026-12-13
+صِحِّي,healthy,adjective,descriptions;health,بِيَاكُل أَكِل مُو صِحِّي — He eats unhealthy food.,2026-12-13
+مَلْيَانِة,full / crowded (fem),adjective,descriptions,هُوِّ سَاكِن بْشَقَّة مَلْيَانِة نَاس — He lives in a crowded apartment.,2026-12-13
+مَشْغُول,busy,adjective,descriptions,كُنْت مَشْغُول؟ — Were you (masc) busy?,2026-12-13
+شَرِس,mean / fierce,adjective,descriptions,كَلْبْنَا شَرِس. — Our dog is mean.,2026-12-13
+مُمْتَازِة,great / excellent (fem),adjective,descriptions,شِرْكِتْكُم مُمْتَازِة. — Your (plural) company is great.,2026-12-13
+هَادْيِة,calm / peaceful (fem),adjective,descriptions,مَزْرَعِتْهُم هَادْيِة. — Their farm is peaceful.,2026-12-13
+مُخْتَلْفِة,different (fem),adjective,descriptions,عِنْدِي خَمِسْطَعْشَر شِرْكِة مُخْتَلْفِة — I have 15 different businesses.,2026-12-13
+مُحْتَلِّة,occupied (fem),adjective,descriptions,فَلَسْطِين مُحْتَلِّة. — Palestine is occupied.,2026-12-13
+مَريض,sick,adjective,feelings;health,هو مش مَريض — He's not sick.,2026-12-13
+تعبان,tired,adjective,feelings,أنا مش تعبان — I am not tired.,2026-12-13
+بَرْدان,cold (feeling cold),adjective,feelings,أَنا بَرْدان كْتير — I'm so cold.,2026-12-13
+حَرّان,hot (feeling hot),adjective,feelings,أَنا حَرّان اليَوْم — I'm hot today.,2026-12-13
+جَوْعان,hungry (also جُوعَان),adjective,feelings,أَنا جَوْعان — I'm hungry.,2026-12-13
+عَطْشان,thirsty,adjective,feelings,الفيل عَطْشان — The elephant is thirsty.,2026-12-13
+زَعْلان,upset,adjective,feelings,ليش إِنْت زَعْلان؟ — Why are you (masc.) upset,2026-12-13
+مْعَصَّبِة,angry (fem),adjective,feelings,هِيِّ مْعَصَّبِة شْوَي — She's a little angry.,2026-12-13
+مَبْسوط,happy,adjective,feelings,هُوَّ مَبْسوط لأَنُّو نَجَح — He's happy because he passed.,2026-12-13
+سَعيدة,happy (fem),adjective,feelings,هي مش سَعيدة — She's not happy.,2026-12-13
+أَصْفَر,yellow,adjective,colors,بَيْتَك أَصْفَر؟  إيه — Is your (male) house yellow? Yes.,2026-12-13
+بُنِّي,brown,adjective,colors,حْجَابِي بُنِّي — My hijab is brown.,2026-12-13
+أبيض,white,adjective,colors,الحَيَوَان أبيض — The animal is white.,2026-12-13
+سَوْداء,black (fem),adjective,colors,الكُرة سَوْداء — The ball is black.,2026-12-13
+أخضر,green,adjective,colors,ليش الحِصان أخضر — Why is the horse green?,2026-12-13
+غامِق,dark,adjective,colors,الوِشاح غامِق — The scarf is dark.,2026-12-13
+عَرَبي,Arabic,adjective,language;nationalities,عندي دَرس عَرَبي بِالصَّباح — I have an Arabic lesson in the morning.,2026-12-13
+صِينِي,Chinese,adjective,language;nationalities,هُمِّه بْيِتْكَلَّمُوا صِينِي — They speak Chinese.,2026-12-13
+إِنْجْلِيزِي,English,adjective,language;nationalities,إحنا بْنِتْكَلَّم/مْنِتْكَلَّم إِنْجْلِيزِي — We speak English.,2026-12-13
+إِسْبَانِي,Spanish,adjective,language;nationalities,إنتو بْتِتْكَلَّمُوا إِسْبَانِي؟ — Do you (plural) speak Spanish?,2026-12-13
+مَغْرِبِي,Moroccan,adjective,nationalities,هُوِّ كُومِيدِي مَغْرِبِي — He is a Moroccan comedian.,2026-12-13
+أُرْدُنِي,Jordanian,adjective,nationalities,هَادَا الْحْصَان أُرْدُنِي — This horse is Jordanian.,2026-12-13
+بْرِيطَانِيِّة,British (fem),adjective,nationalities,هَادِي مُنَظَّمِة بْرِيطَانِيِّة — This is a British organization.,2026-12-13
+سْعُودِي,Saudi,adjective,nationalities,فِي نَفْط سْعُودِي كْتِير بِالْعَالَم — There is a lot of Saudi oil in the world.,2026-12-13
+صِفر,zero (0 / ٠),number,numbers,,2026-12-13
+واحِد,one (1 / ١),number,numbers,عندي واحد بَس — I only have one (masc object).,2026-12-13
+وَحْدَة,one (fem),number,numbers,معِي وَرَقَة وَحْدَة بَس — I only have one paper (piece),2026-12-13
+اتنين,two (2 / ٢),number,numbers,,2026-12-13
+تلاتة,three (3 / ٣),number,numbers,,2026-12-13
+تْلَات,three (before a noun),number,numbers,فِي تْلَات دُوَل جَنْب بَاكِسْتَان — There are three countries next to Pakistan.,2026-12-13
+اربعة,four (4 / ٤),number,numbers,,2026-12-13
+خمسة,five (5 / ٥),number,numbers,,2026-12-13
+سِتّة,six (6 / ٦),number,numbers,,2026-12-13
+سِتّ,six (before a noun),number,numbers,بَشُوف/بْشُوف سِتّ دُوَل مِن رَاس الْجَبَل — I see six countries from the top of the mountain.,2026-12-13
+سَبعة,seven (7 / ٧),number,numbers,,2026-12-13
+سَبِع,seven (before a noun),number,numbers,مَعْكُم سَبِع مُسَدَّسَات — Y'all have (on you) seven guns.,2026-12-13
+تمانية,eight (8 / ٨),number,numbers,,2026-12-13
+تِسعة,nine (9 / ٩),number,numbers,,2026-12-13
+عَشَرة,ten (10 / ١٠),number,numbers,,2026-12-13
+تَلَتْطَعْشَر,thirteen (13),number,numbers,عِنْدَك تَلَتْطَعْشَر كْتَاب؟ — You have 13 books?,2026-12-13
+أَرْبَعْطَعْشَر,fourteen (14),number,numbers,فِي أَرْبَعْطَعْشَر عِيلِة بِشَارِعِي — There's 14 families on my street.,2026-12-13
+خَمِسْطَعْشَر,fifteen (15),number,numbers,عِنْدِي خَمِسْطَعْشَر شِرْكِة مُخْتَلْفِة — I have 15 different businesses.,2026-12-13
