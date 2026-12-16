@@ -452,14 +452,14 @@ word,translation,part_of_speech,tags,example,date_added
 إِنْجْلِيزِي,English,adjective,language;nationalities,إحنا بْنِتْكَلَّم/مْنِتْكَلَّم إِنْجْلِيزِي — We speak English.,2026-12-13
 إِسْبَانِي,Spanish,adjective,language;nationalities,إنتو بْتِتْكَلَّمُوا إِسْبَانِي؟ — Do you (plural) speak Spanish?,2026-12-13
 مَغْرِبِي,Moroccan,adjective,nationalities,هُوِّ كُومِيدِي مَغْرِبِي — He is a Moroccan comedian.,2026-12-13
-أُرْدُنِي,Jordanian,adjective,nationalities,هَادَا الْحْصَان أُرْدُنِي — This horse is Jordanian.,2026-12-13
+أُرْدُنِيأُرْدُنِي,Jordanian,adjective,nationalities,هَادَا الْحْصَان أُرْدُنِي — This horse is Jordanian.,2026-12-13
 بْرِيطَانِيِّة,British (fem),adjective,nationalities,هَادِي مُنَظَّمِة بْرِيطَانِيِّة — This is a British organization.,2026-12-13
-سْعُودِي,Saudi,adjective,nationalities,فِي نَفْط سْعُودِي كْتِير بِالْعَالَم — There is a lot of Saudi oil in the world.,2026-12-13
+سْعُودِي,,adjective,nationalities,فِي نَفْط سْعُودِي كْتِير بِالْعَالَم — There is a lot of Saudi oil in the world.,2026-12-13
 صِفر,zero (0 / ٠),number,numbers,,2026-12-13
 واحِد,one (1 / ١),number,numbers,عندي واحد بَس — I only have one (masc object).,2026-12-13
 وَحْدَة,one (fem),number,numbers,معِي وَرَقَة وَحْدَة بَس — I only have one paper (piece),2026-12-13
 اتنين,two (2 / ٢),number,numbers,,2026-12-13
-تلاتة,three (3 / ٣),number,numbers,,2026-12-13
+تلاتة,three (3 / ٣),number,numbers,,2026-12-13,,
 تْلَات,three (before a noun),number,numbers,فِي تْلَات دُوَل جَنْب بَاكِسْتَان — There are three countries next to Pakistan.,2026-12-13
 اربعة,four (4 / ٤),number,numbers,,2026-12-13
 خمسة,five (5 / ٥),number,numbers,,2026-12-13
